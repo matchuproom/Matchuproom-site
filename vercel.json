@@ -1,6 +1,59 @@
 {
   "rewrites": [
-    { "source": "/articles", "destination": "https://app.matchuproom.com/articles" },
-    { "source": "/articles/:path*", "destination": "https://app.matchuproom.com/articles/:path*" }
+    {
+      "source": "/",
+      "destination": "https://app.matchuproom.com/hub"
+    },
+    {
+      "source": "/rankings",
+      "destination": "https://app.matchuproom.com/hub/rankings"
+    },
+    {
+      "source": "/start-sit",
+      "destination": "https://app.matchuproom.com/hub/start-sit"
+    },
+    {
+      "source": "/waivers",
+      "destination": "https://app.matchuproom.com/hub/waivers"
+    },
+    {
+      "source": "/streamers",
+      "destination": "https://app.matchuproom.com/hub/streamers"
+    },
+    {
+      "source": "/risers",
+      "destination": "https://app.matchuproom.com/hub/risers"
+    },
+    {
+      "source": "/matchups",
+      "destination": "https://app.matchuproom.com/hub/matchups"
+    },
+    {
+      "source": "/rankings/:path*",
+      "destination": "https://app.matchuproom.com/hub/rankings/:path*"
+    },
+    {
+      "source": "/matchups/:path*",
+      "destination": "https://app.matchuproom.com/hub/matchups/:path*"
+    },
+    {
+      "source": "/articles",
+      "destination": "https://app.matchuproom.com/articles"
+    },
+    {
+      "source": "/articles/:path*",
+      "destination": "https://app.matchuproom.com/articles/:path*"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://app.matchuproom.com/articles/sitemap.xml"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
